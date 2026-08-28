@@ -5,7 +5,7 @@
 
 기능 구현 자체보다 **인증·권한, 검증, 실패 처리, 운영과 복구까지 고려한 구조**를 중요하게 생각합니다.
 
-[Portfolio](https://study734.github.io) · [GitHub](https://github.com/study734)
+[Portfolio](https://taewook-im.vercel.app) · [GitHub](https://github.com/study734)
 
 ---
 
